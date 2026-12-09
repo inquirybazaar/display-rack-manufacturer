@@ -26,6 +26,7 @@ import {
 
 import categories from "@/utils/data";
 import InquiryPopup from "@/components/layout/InquiryPopup";
+import { handleCallClick } from "@/libs/track";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -314,6 +315,7 @@ function CategorySidebar({
 
                 <Link
                    href="tel:+919711282675"
+                    onClick={() => handleCallClick({ source: "website" })}
                     className="mt-4 flex items-center justify-center gap-2 text-xs font-semibold text-white/80 hover:text-secondary"
                 >
                     <Phone size={14} />

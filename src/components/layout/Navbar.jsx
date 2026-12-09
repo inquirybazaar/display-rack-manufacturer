@@ -30,6 +30,7 @@ import ProductMegaMenu, {
   products,
 } from "./ProductMegaMenu";
 import InquiryPopup from "./InquiryPopup";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 const PHONE = "+918587901795"; // Add actual phone number
 const EMAIL = "aryaindustry36@gmail.com"; // Add actual email
@@ -257,6 +258,7 @@ export default function Navbar() {
             {/* Phone */}
             <a
               href={PHONE ? `tel:${PHONE}` : "/contact-us"}
+              onClick={PHONE ? () => handleCallClick({ source: "website" }) : undefined}
               className="group flex items-center gap-2 transition-colors hover:text-secondary"
             >
               <FaPhoneAlt
@@ -395,6 +397,7 @@ export default function Navbar() {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
               className=" group inline-flex h-[44px] min-w-[125px] shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-primary/30 bg-white px-4 text-[13px] font-bold text-primary transition-all duration-300 hover:border-secondary hover:bg-secondary/5 hover:shadow-md"
             >
               <FaWhatsapp
@@ -430,6 +433,7 @@ export default function Navbar() {
               target={WHATSAPP ? "_blank" : undefined}
               rel={WHATSAPP ? "noopener noreferrer" : undefined}
               aria-label="Contact on WhatsApp"
+              onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
               className="flex h-10 w-10 items-center justify-center rounded-lg border border-border text-[#25D366] transition-colors hover:bg-surface"
             >
               <FaWhatsapp size={30} />
@@ -512,6 +516,7 @@ export default function Navbar() {
                 target={WHATSAPP ? "_blank" : undefined}
                 rel={WHATSAPP ? "noopener noreferrer" : undefined}
                 onClick={() => setMenuOpen(false)}
+                onClickCapture={() => handleWhatsappClick({ source: "Website Navbar" })}
                 className="flex items-center justify-center gap-2 rounded-lg border border-primary/30 px-3 py-3.5 text-sm font-bold text-primary"
               >
                 <FaWhatsapp

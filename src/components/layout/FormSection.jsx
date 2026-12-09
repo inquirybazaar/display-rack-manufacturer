@@ -4,6 +4,7 @@ import axios from "axios";
 import categories from "@/utils/data";
 import gsap from "gsap";
 import Link from 'next/link';
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 const initialForm = {
     name: "",
@@ -149,6 +150,7 @@ Contact: ${formData.phone}`;
 
             if (whatsappWindow) {
                 whatsappWindow.opener = null;
+                handleWhatsappClick({ source: "Contact Form Submission" });
                 whatsappWindow.location.href = whatsappUrl;
             }
 
@@ -459,6 +461,7 @@ Contact: ${formData.phone}`;
                                         </h4>
                                         <a
                                             href="tel:+919711282675"
+                                            onClick={() => handleCallClick({ source: "website" })}
                                             className="text-sm leading-7 text-white/65 transition-colors hover:text-secondary"
                                         >
                                             +91-9711282675

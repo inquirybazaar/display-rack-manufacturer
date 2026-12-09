@@ -14,6 +14,7 @@ import {
   FaBuilding,
   FaClock,
 } from "react-icons/fa";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 const cities = [
   {
@@ -142,6 +143,7 @@ export default function NoidaContactSection() {
                 href="https://wa.me/918587901795"
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => handleWhatsappClick({ source: "Noida Contact Section" })}
                 className="group flex min-h-[56px] w-full items-center justify-center gap-3 rounded-2xl border-[1.5px] border-white/90 bg-white/[0.03] px-4 py-4 text-sm font-extrabold text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#25D366] hover:bg-[#25D366] sm:w-auto sm:px-6 sm:text-base"
               >
                 <FaWhatsapp className="shrink-0 text-2xl sm:text-[31px]" />
@@ -226,6 +228,7 @@ export default function NoidaContactSection() {
                 const value = item.href ? (
                   <a
                     href={item.href}
+                    onClick={item.href.startsWith("tel:") ? () => handleCallClick({ source: "website" }) : undefined}
                     className="min-w-0 break-all text-[13px] font-medium leading-relaxed hover:text-[#ff6900] sm:text-base lg:text-lg"
                   >
                     {item.value}

@@ -11,6 +11,7 @@ import {
   PhoneCall,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 const navItems = [
   {
@@ -115,6 +116,8 @@ export default function MobileBottomNav() {
               href={item.href}
               className={commonClasses}
               aria-label={item.name}
+              onClick={item.name === "Whatsapp" ? () => handleWhatsappClick({ source: "Mobile Bottom Navigation" }) : undefined}
+              onClickCapture={item.name === "Call Us" ? () => handleCallClick({ source: "website" }) : undefined}
             >
               {content}
             </a>

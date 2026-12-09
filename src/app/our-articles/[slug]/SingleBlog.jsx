@@ -28,6 +28,7 @@ import {
 } from "react-icons/fa";
 
 import InquiryPopup from "@/components/layout/InquiryPopup";
+import { handleWhatsappClick } from "@/libs/track";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -390,6 +391,7 @@ export default function SingleBlog({
                                                     href={item.href}
                                                     target="_blank"
                                                     rel="noopener noreferrer"
+                                                    onClick={item.name === "WhatsApp" ? () => handleWhatsappClick({ source: "Article Share" }) : undefined}
                                                     aria-label={`Share on ${item.name}`}
                                                     className="flex h-10 w-10 items-center justify-center rounded-full border border-border text-primary transition-all duration-300 hover:-translate-y-1 hover:border-secondary hover:bg-secondary hover:text-white"
                                                 >

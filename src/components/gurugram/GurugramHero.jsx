@@ -5,6 +5,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import axios from "axios";
 import categories from "@/utils/data";
+import { handleWhatsappClick } from "@/libs/track";
 import {
   MapPin,
   Store,
@@ -562,6 +563,7 @@ Please arrange a free site visit and share the rack layout and quotation.`;
                     href={whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() => handleWhatsappClick({ source: "Gurugram Hero Form WhatsApp" })}
                     className="underline"
                   >
                     Open WhatsApp

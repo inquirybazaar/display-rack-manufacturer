@@ -33,6 +33,7 @@ import categories from "@/utils/data";
 import CTASection from "../home/CTASection";
 import { FaWhatsapp } from "react-icons/fa";
 import FormSection from "../layout/FormSection";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -720,6 +721,7 @@ export default function ProductPage({
 
                                 <a
                                     href={`tel:${PHONE}`}
+                                    onClick={() => handleCallClick({ source: "website" })}
                                     className="group flex min-h-[56px] items-center justify-center sm:gap-3 gap-1 rounded-lg border-[1.5px] border-primary sm:px-4 px-2 py-4 text-sm font-extrabold text-primary transition-all duration-300 hover:-translate-y-1 hover:bg-primary hover:text-white"
                                 >
                                     <Phone size={19} />
@@ -733,6 +735,7 @@ export default function ProductPage({
                                 href={whatsappUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
+                                onClick={() => handleWhatsappClick({ source: "Product Inquiry" })}
                                 className="product-info-reveal mt-4 flex items-center justify-center gap-2 rounded-lg border border-[#25D366]/25 bg-[#25D366]/5 px-5 py-3.5 text-sm font-bold text-[#168C45] transition-colors hover:bg-[#25D366]/10"
                             >
                                 <FaWhatsapp size={19} />

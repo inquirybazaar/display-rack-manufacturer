@@ -3,6 +3,7 @@
 import React from "react";
 import { PhoneCall } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 const PHONE = "+918587901795";
 const WHATSAPP = "918587901795";
@@ -21,6 +22,7 @@ export default function FloatingContact() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Chat with us on WhatsApp"
+                onClick={() => handleWhatsappClick({ source: "Floating WhatsApp Button" })}
                 className="group relative flex items-center justify-center"
             >
                 {/* Hover Label */}
@@ -64,6 +66,7 @@ export default function FloatingContact() {
             <a
                 href={`tel:${PHONE}`}
                 aria-label="Call Arya Insulation"
+                onClick={() => handleCallClick({ source: "website" })}
                 className="group relative flex items-center justify-center"
             >
                 {/* Hover Label */}

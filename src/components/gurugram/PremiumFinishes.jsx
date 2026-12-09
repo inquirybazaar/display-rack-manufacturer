@@ -11,6 +11,7 @@ import {
   FaLightbulb,
   FaRegWindowMaximize,
 } from "react-icons/fa";
+import { handleWhatsappClick } from "@/libs/track";
 
 const finishes = [
   {
@@ -137,6 +138,7 @@ export default function PremiumFinishes() {
               href={whatsappLink}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => handleWhatsappClick({ source: "Gurugram Premium Finishes" })}
               whileHover={{ scale: 1.035, y: -3 }}
               whileTap={{ scale: 0.97 }}
               className="mt-7 inline-flex items-center justify-center gap-3 rounded-[20px] bg-[#ff6500] px-6 py-4 text-sm font-extrabold text-white shadow-[0_10px_25px_rgba(255,101,0,0.18)] transition-colors hover:bg-[#e95700] sm:px-8 sm:text-lg"

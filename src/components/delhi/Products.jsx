@@ -18,6 +18,7 @@ import "swiper/css/navigation";
 
 gsap.registerPlugin(ScrollTrigger);
 import categories from "@/utils/data";
+import { handleWhatsappClick } from "@/libs/track";
 
 const WHATSAPP = "918587901795";
 
@@ -191,6 +192,7 @@ export default function Products({city}) {
                                     href={getEnquiryUrl(category.name)}
                                     target="_blank"
                                     rel="noopener noreferrer"
+                                    onClick={() => handleWhatsappClick({ source: "Delhi Product Category" })}
                                     aria-label={`Enquire about ${category.name} on WhatsApp`}
                                     className="group block"
                                 >

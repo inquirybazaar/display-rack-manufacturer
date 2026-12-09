@@ -15,6 +15,7 @@ import {
   Clock3,
 } from "lucide-react";
 import categories from "@/utils/data";
+import { handleWhatsappClick } from "@/libs/track";
 
 const benefits = [
   "Free site visit and layout in Delhi",
@@ -529,6 +530,7 @@ Please arrange a free site visit and share the rack layout and quotation.`;
                           href={whatsappUrl}
                           target="_blank"
                           rel="noopener noreferrer"
+                          onClick={() => handleWhatsappClick({ source: "Delhi Hero Form WhatsApp" })}
                           className="mt-2 inline-block font-bold text-[#F58220] underline"
                         >
                           Open WhatsApp

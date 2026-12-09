@@ -19,6 +19,7 @@ import {
   FaYoutube,
 } from "react-icons/fa";
 import { usePathname } from "next/navigation";
+import { handleWhatsappClick } from "@/libs/track";
 
 const footerLinks = [
   {
@@ -299,6 +300,7 @@ Mobile: NA`;
                       href={whatsappUrl}
                       target="_blank"
                       rel="noopener noreferrer"
+                      onClick={() => handleWhatsappClick({ source: "Website Footer" })}
                       className="mt-2 inline-flex items-center gap-1 text-xs font-bold text-green-800 underline"
                     >
                       Open WhatsApp

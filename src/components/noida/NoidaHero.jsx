@@ -15,6 +15,7 @@ import {
   FaArrowRight,
 } from "react-icons/fa";
 import InquiryPopup from "../layout/InquiryPopup";
+import { handleWhatsappClick } from "@/libs/track";
 
 const features = [
   {
@@ -493,6 +494,7 @@ Please share the package price.`;
                     href={whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() => handleWhatsappClick({ source: "Noida Hero Form WhatsApp" })}
                     className="font-bold underline"
                   >
                     Open WhatsApp

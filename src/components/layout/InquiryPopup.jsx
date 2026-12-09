@@ -20,6 +20,7 @@ import {
     AlertCircle,
 } from "lucide-react";
 import categories from "@/utils/data";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 gsap.registerPlugin(useGSAP);
 export default function InquiryPopup({
     options,
@@ -207,6 +208,7 @@ Contact: ${payload.phone}`;
 
             if (whatsappWindow) {
                 whatsappWindow.opener = null;
+                handleWhatsappClick({ source: "Inquiry Popup Submission" });
                 whatsappWindow.location.href = whatsappUrl;
             }
 
@@ -266,7 +268,7 @@ Contact: ${payload.phone}`;
                     </div>
                     <div className="inquiry-reveal mt-10 border-t border-white/20 pt-6">
                         <p className="mb-3 text-xs uppercase tracking-widest text-white/60">Talk to our team</p>
-                        <a href="tel:+918587901795" className="flex items-center gap-3 text-lg font-bold hover:text-secondary"><Phone size={19} className="text-secondary" /> +91 85879 01795</a>
+                        <a href="tel:+918587901795" onClick={() => handleCallClick({ source: "website" })} className="flex items-center gap-3 text-lg font-bold hover:text-secondary"><Phone size={19} className="text-secondary" /> +91 85879 01795</a>
                         <a href="mailto:aryaindustry36@gmail.com" className="mt-3 flex items-center gap-3 break-all text-sm text-white/80 hover:text-secondary"><Mail size={17} className="shrink-0 text-secondary" /> aryaindustry36@gmail.com</a>
                     </div>
                 </aside>

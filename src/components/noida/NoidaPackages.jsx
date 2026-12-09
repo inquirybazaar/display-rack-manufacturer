@@ -17,6 +17,7 @@ import {
   FaArrowRight,
   FaStar,
 } from "react-icons/fa";
+import { handleWhatsappClick } from "@/libs/track";
 
 const benefits = [
   {
@@ -317,6 +318,7 @@ export default function NoidaPackages() {
                     href={getPackageEnquiryUrl(pkg.name)}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() => handleWhatsappClick({ source: "Noida Package CTA" })}
                     className={`group/btn mt-5 md:mt-7 flex min-h-[55px] w-full items-center justify-center gap-4 rounded-full border-[1.5px] px-4 py-3 text-sm font-extrabold transition-all duration-300 sm:text-base ${
                       pkg.featured
                         ? "border-[#ff6900] bg-[#ff6900] text-white hover:border-[#e95b00] hover:bg-[#e95b00]"
