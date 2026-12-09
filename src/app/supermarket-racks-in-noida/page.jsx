@@ -11,6 +11,12 @@ import NoidaHero from '@/components/noida/NoidaHero'
 import Products from '@/components/delhi/Products'
 import NoidaTestimonials from '@/components/noida/NoidaTestimonials'
 
+export const metadata = {
+  title: 'Supermarket Racks in Noida | Manufacturer & Supplier',
+  description:
+    'Find supermarket racks in Noida for retail stores, grocery shops and departmental stores. Explore durable supermarket display racks and shelving systems.',
+}
+
 export default function page() {
   return (
    <>

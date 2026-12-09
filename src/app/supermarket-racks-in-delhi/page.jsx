@@ -11,6 +11,12 @@ import StatsSection from '@/components/delhi/StatsSection'
 import WhyChooseUs from '@/components/delhi/WhyChooseUs'
 import React from 'react'
 
+export const metadata = {
+  title: 'Supermarket Racks in Delhi | Display Rack Manufacturer',
+  description:
+    'Buy supermarket racks in Delhi for grocery stores, retail outlets and supermarkets. Explore wall racks, gondola racks and customized display shelving.',
+}
+
 export default function page() {
   return (
     <>

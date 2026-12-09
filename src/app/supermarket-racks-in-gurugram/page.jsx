@@ -10,6 +10,12 @@ import GurugramTestimonials from '@/components/gurugram/GurugramTestimonials'
 import PremiumFinishes from '@/components/gurugram/PremiumFinishes'
 import React from 'react'
 
+export const metadata = {
+  title: 'Supermarket Racks in Gurugram | Retail Rack Supplier',
+  description:
+    'Explore supermarket racks in Gurugram for modern retail stores and grocery outlets. Get durable display racks, storage shelving and customized solutions.',
+}
+
 export default function page() {
   return (
    <>
