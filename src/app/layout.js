@@ -31,7 +31,7 @@ const schema = {
     {
       "@type": "Organization",
       "@id": "https://supermarketrack.net/#organization",
-      name: "Arya Insulation",
+      name: "Arya Insulation Pvt. Ltd.",
       url: "https://supermarketrack.net/",
       description:
         "Manufacturer and supplier of supermarket racks, grocery racks, retail display racks, departmental store racks, wall display racks and commercial shelving solutions.",
