@@ -25,9 +25,55 @@ export const metadata = {
     "Supermarket racks for supermarkets, hypermarkets, grocery and departmental stores in Delhi, Noida, Gurugram and Faridabad. Free layout and installation.",
 };
 
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://supermarketrack.net/#organization",
+      name: "Arya Insulation",
+      url: "https://supermarketrack.net/",
+      description:
+        "Manufacturer and supplier of supermarket racks, grocery racks, retail display racks, departmental store racks, wall display racks and commercial shelving solutions.",
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://supermarketrack.net/#website",
+      url: "https://supermarketrack.net/",
+      name: "Supermarket Rack Manufacturer",
+      publisher: {
+        "@id": "https://supermarketrack.net/#organization",
+      },
+      inLanguage: "en-IN",
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://supermarketrack.net/#webpage",
+      url: "https://supermarketrack.net/",
+      name: "Supermarket Rack Manufacturer in India",
+      description:
+        "Explore supermarket racks, grocery racks and retail display shelving solutions for supermarkets, grocery stores and departmental stores.",
+      isPartOf: {
+        "@id": "https://supermarketrack.net/#website",
+      },
+      about: {
+        "@id": "https://supermarketrack.net/#organization",
+      },
+      inLanguage: "en-IN",
+    },
+  ],
+};
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="canonical" href="https://supermarketrack.net/" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      </head>
       <body
         className={`${manrope.variable} ${inter.variable} antialiased`}
       >
