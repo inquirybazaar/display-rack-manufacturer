@@ -110,37 +110,10 @@ export default function Hero() {
         };
     }, []);
 
-    // ================= PLAY / PAUSE =================
-    const togglePlay = async () => {
-        const video = videoRef.current;
-        if (!video) return;
-
-        if (video.paused) {
-            try {
-                await video.play();
-                setIsPlaying(true);
-            } catch {
-                setIsPlaying(false);
-            }
-        } else {
-            video.pause();
-            setIsPlaying(false);
-        }
-    };
-
-    // ================= MUTE / UNMUTE =================
-    const toggleMute = () => {
-        const video = videoRef.current;
-        if (!video) return;
-
-        video.muted = !video.muted;
-        setIsMuted(video.muted);
-    };
-
     return (
         <section
             ref={heroRef}
-            className="relative isolate flex min-h-[650px] items-center justify-center overflow-hidden bg-primary text-white sm:min-h-[580px]"
+            className="relative isolate flex min-h-[400px] items-center justify-center overflow-hidden bg-primary text-white sm:min-h-[580px]"
         >
             {/* ================= BACKGROUND VIDEO ================= */}
             <div className="pointer-events-none absolute inset-0 z-0">

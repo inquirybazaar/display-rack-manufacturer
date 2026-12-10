@@ -11,7 +11,7 @@ import {
 import { FaYoutube } from "react-icons/fa";
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Keyboard, A11y } from "swiper/modules";
+import { Keyboard, A11y, Autoplay } from "swiper/modules";
 
 import "swiper/css";
 
@@ -168,9 +168,14 @@ export default function YoutubeShorts() {
             <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
                 <Swiper
-                    modules={[Keyboard, A11y]}
+                    modules={[Keyboard, A11y, Autoplay]}
                     onSwiper={(swiper) => {
                         swiperRef.current = swiper;
+                    }}
+                    autoplay={{
+                        delay: 15000,
+                        disableOnInteraction: false,
+                        pauseOnMouseEnter: false,
                     }}
                     onSlideChange={(swiper) => {
                         setActiveIndex(swiper.realIndex);
