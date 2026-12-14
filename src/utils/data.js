@@ -1,7 +1,9 @@
-export default [
+const categories = [
     {
         "name": "Kirana & Grocery Store Supermarket Racks",
         "slug": "kirana-and-grocery-store-supermarket-racks",
+        "metaTitle": "Kirana & Grocery Store Supermarket Racks | Arya Insulation",
+        "metaDescription": "Explore Kirana & Grocery Store Supermarket Racks from Arya Insulation. Discover premium storage and display rack solutions for your business.",
         "image": "/categories/1.webp",
         "png": "/categories/11.webp",
         "products": [
@@ -362,6 +364,8 @@ export default [
     {
         "name": "Hypermarket & Departmental Store Supermarket Racks",
         "slug": "hypermarket-and-departmental-store-supermarket-racks",
+        "metaTitle": "Hypermarket & Departmental Store Racks | Arya Insulation",
+        "metaDescription": "Explore Hypermarket & Departmental Store Supermarket Racks from Arya Insulation. Discover premium storage and display rack solutions for your business.",
         "image": "/categories/2.webp",
         "png": "/categories/12.webp",
         "products": [
@@ -771,6 +775,8 @@ export default [
     {
         "name": "Convenience Store & Mini Mart Supermarket Racks",
         "slug": "convenience-store-and-mini-mart-supermarket-racks",
+        "metaTitle": "Mini Mart & Convenience Store Racks | Arya Insulation",
+        "metaDescription": "Explore Convenience Store & Mini Mart Supermarket Racks from Arya Insulation. Discover premium storage and display rack solutions for your business.",
         "image": "/categories/3.webp",
         "png": "/categories/13.webp",
         "products": [
@@ -1193,6 +1199,8 @@ export default [
     {
         "name": "Medical & Pharmacy Store Supermarket Racks",
         "slug": "medical-and-pharmacy-store-supermarket-racks",
+        "metaTitle": "Medical & Pharmacy Store Supermarket Racks | Arya Insulation",
+        "metaDescription": "Explore Medical & Pharmacy Store Supermarket Racks from Arya Insulation. Discover premium storage and display rack solutions for your business.",
         "image": "/categories/4.webp",
         "png": "/categories/14.webp",
         "products": [
@@ -1621,6 +1629,8 @@ export default [
     {
         "name": "Fruit, Vegetable & Organic Store Supermarket Racks",
         "slug": "fruit-vegetable-and-organic-store-supermarket-racks",
+        "metaTitle": "Fruit & Organic Store Display Racks | Arya Insulation",
+        "metaDescription": "Explore Fruit, Vegetable & Organic Store Supermarket Racks from Arya Insulation. Discover premium storage and display rack solutions for your business.",
         "image": "/categories/5.webp",
         "png": "/categories/15.webp",
         "products": [
@@ -1971,6 +1981,8 @@ export default [
     {
         "name": "Bakery, Snacks & Beverage Supermarket Racks",
         "slug": "bakery-snacks-and-beverage-supermarket-racks",
+        "metaTitle": "Bakery, Snacks & Beverage Display Racks | Arya Insulation",
+        "metaDescription": "Explore Bakery, Snacks & Beverage Supermarket Racks from Arya Insulation. Discover premium storage and display rack solutions for your business.",
         "image": "/categories/6.webp",
         "png": "/categories/16.webp",
         "products": [
@@ -2375,6 +2387,8 @@ export default [
     {
         "name": "Mobile & Electronics Store Supermarket Racks",
         "slug": "mobile-and-electronics-store-supermarket-racks",
+        "metaTitle": "Mobile & Electronics Store Racks | Arya Insulation",
+        "metaDescription": "Explore Mobile & Electronics Store Supermarket Racks from Arya Insulation. Discover premium storage and display rack solutions for your business.",
         "image": "/categories/7.webp",
         "png": "/categories/17.webp",
         "products": [
@@ -2780,6 +2794,8 @@ export default [
     {
         "name": "Cosmetic & Personal Care Store Supermarket Racks",
         "slug": "cosmetic-and-personal-care-store-supermarket-racks",
+        "metaTitle": "Cosmetic & Personal Care Store Racks | Arya Insulation",
+        "metaDescription": "Explore Cosmetic & Personal Care Store Supermarket Racks from Arya Insulation. Discover premium storage and display rack solutions for your business.",
         "image": "/categories/8.webp",
         "png": "/categories/18.webp",
         "products": [
@@ -3241,6 +3257,8 @@ export default [
     {
         "name": "Stationery, Toy & Gift Store Supermarket Racks",
         "slug": "stationery-toy-and-gift-store-supermarket-racks",
+        "metaTitle": "Racks for Stationery, Toy & Gift Stores | Arya Insulation",
+        "metaDescription": "Explore Stationery, Toy & Gift Store Supermarket Racks from Arya Insulation. Discover premium storage and display rack solutions for your business.",
         "image": "/categories/9.webp",
         "png": "/categories/19.webp",
         "products": [
@@ -3748,6 +3766,8 @@ export default [
     {
         "name": "Hardware, Paint & Home Store Supermarket Racks",
         "slug": "hardware-paint-and-home-store-supermarket-racks",
+        "metaTitle": "Hardware, Paint & Home Store Racks | Arya Insulation",
+        "metaDescription": "Explore Hardware, Paint & Home Store Supermarket Racks from Arya Insulation. Discover premium storage and display rack solutions for your business.",
         "image": "/categories/10.webp",
         "png": "/categories/20.webp",
         "products": [
@@ -4204,3 +4224,62 @@ export default [
         ]
     }
 ]
+
+const metaTitleOverrides = {
+    "wall-mounted-kirana-store-supermarket-rack": "Wall Mounted Kirana Store Supermarket Rack | Arya Insulation",
+    "single-sided-grocery-wall-supermarket-rack": "Single Sided Grocery Wall Supermarket Rack | Arya Insulation",
+    "corner-kirana-supermarket-rack": "Corner Kirana Rack Manufacturer in India | Arya Insulation",
+    "fruit-supermarket-rack": "Fruit Rack Manufacturer for Retail Stores | Arya Insulation",
+    "stainless-steel-vegetable-supermarket-rack": "Stainless Steel Vegetable Supermarket Rack | Arya Insulation",
+    "slatwall-mobile-supermarket-rack": "Slatwall Mobile Rack Manufacturer | Arya Insulation",
+    "battery-and-small-electronics-supermarket-rack": "Battery & Small Electronics Rack | Arya Insulation",
+    "lubricant-oil-supermarket-rack": "Lubricant Oil Rack Manufacturer in India | Arya Insulation",
+    "auto-parts-supermarket-rack": "Auto Parts Rack Manufacturer in Delhi NCR | Arya Insulation",
+    "home-utility-and-plasticware-supermarket-rack": "Home Utility & Plasticware Rack in India | Arya Insulation",
+    "paint-shop-supermarket-rack": "Paint Shop Rack Manufacturer in Delhi NCR | Arya Insulation",
+    "fastener-bin-supermarket-rack": "Fastener Bin Rack Manufacturer in India | Arya Insulation",
+    "skin-care-supermarket-rack": "Skin Care Rack Manufacturer in Delhi NCR | Arya Insulation",
+    "tea-and-coffee-supermarket-rack": "Tea & Coffee Rack Manufacturer in India | Arya Insulation",
+    "bakery-bread-supermarket-rack": "Bakery Bread Rack Manufacturer in India | Arya Insulation",
+    "chips-hanging-supermarket-rack": "Chips Hanging Rack Manufacturer in India | Arya Insulation",
+    "premium-supermarket-rack": "Premium Rack Manufacturer in Delhi NCR | Arya Insulation",
+    "ayurvedic-and-herbal-display-supermarket-rack": "Ayurvedic & Herbal Display Rack in India | Arya Insulation",
+    "school-bag-supermarket-rack": "School Bag Rack Manufacturer in Delhi NCR | Arya Insulation",
+    "toy-store-supermarket-rack": "Toy Store Rack Manufacturer in Delhi NCR | Arya Insulation",
+    "book-store-supermarket-rack": "Book Store Rack Manufacturer in Delhi NCR | Arya Insulation",
+    "greeting-card-supermarket-rack": "Greeting Card Rack Manufacturer in India | Arya Insulation",
+    "art-and-craft-supermarket-rack": "Art & Craft Rack Manufacturer in Delhi NCR | Arya Insulation",
+    "pooja-samagri-supermarket-rack": "Pooja Samagri Rack Manufacturer in India | Arya Insulation",
+    "gift-shop-supermarket-rack": "Gift Shop Rack Manufacturer in Delhi NCR | Arya Insulation",
+    "namkeen-and-packaged-snacks-supermarket-rack": "Namkeen & Packaged Snacks Supermarket Rack | Arya Insulation",
+};
+
+const descriptionsAlreadyExact = new Set([
+    "battery-and-small-electronics-supermarket-rack",
+    "home-utility-and-plasticware-supermarket-rack",
+]);
+
+for (const category of categories) {
+    for (const product of category.products) {
+        if (metaTitleOverrides[product.slug]) {
+            product.metaTitle = metaTitleOverrides[product.slug];
+        }
+
+        if (
+            product.metaDescription &&
+            product.metaDescription.includes("Contact us for customized rack options.") &&
+            !descriptionsAlreadyExact.has(product.slug)
+        ) {
+            let rackName = product.name
+                .replace(/ Supermarket Rack$/, "")
+                .replace(/ and /gi, " & ")
+                .toLowerCase();
+
+            product.metaDescription =
+                `Arya Insulation offers ${rackName} supermarket rack for retail stores. ` +
+                "Ask about custom rack sizes, layouts and supply options across Delhi NCR.";
+        }
+    }
+}
+
+export default categories;

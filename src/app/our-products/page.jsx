@@ -6,7 +6,7 @@ export const metadata = {
 
 
     description:
-        "86 supermarket display racks for grocery, hypermarket, pharmacy, convenience, bakery, electronics and hardware stores. Custom sizes and a free store layout.",
+        "Browse supermarket display racks and shelving from Arya Insulation. Explore solutions for grocery, pharmacy and retail stores, and request a custom layout.",
     alternates: {
         canonical: "/our-products",
     },

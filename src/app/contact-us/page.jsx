@@ -3,9 +3,9 @@ import Contact from './Contact'
 
 
 export const metadata = {
-  title: "Free Supermarket Rack Quote, Delhi NCR | Arya Insulation",
+  title: "Contact Arya Insulation | Rack Enquiries | Arya Insulation",
   description:
-    "Call +91 85879 01795 or send an enquiry for a free supermarket rack quote and store layout. Free installation across Delhi NCR, Monday to Saturday.",
+    "Contact Arya Insulation for supermarket rack enquiries, custom store layouts and installation support. Share your requirements to request a project quote.",
   alternates: {
     canonical: "/contact-us",
   },

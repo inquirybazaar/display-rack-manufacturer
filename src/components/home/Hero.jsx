@@ -18,7 +18,7 @@ import InquiryPopup from "../layout/InquiryPopup";
 export default function Hero() {
     const heroRef = useRef(null);
     const videoRef = useRef(null);
-      const [openPopup, setOpenPopup] = useState(false);
+    const [openPopup, setOpenPopup] = useState(false);
 
 
     const [isPlaying, setIsPlaying] = useState(false);
@@ -165,7 +165,7 @@ export default function Hero() {
                     <h1 className="font-heading text-[clamp(2.2rem,5vw,6rem)] font-extrabold leading-[1.12] tracking-[-0.025em] text-white">
 
                         <span className="hero-heading-line block">
-                            Supermarket Racks Built for
+                            Supermarket Racks Built for{" "}
                         </span>
 
                         <span className="hero-heading-line block">
@@ -202,7 +202,7 @@ export default function Hero() {
 
                         {/* Secondary Button */}
                         <buttom
-                          onClick={() => setOpenPopup(true)}
+                            onClick={() => setOpenPopup(true)}
                             className="hero-button group inline-flex min-h-[56px] shrink-0 items-center justify-center gap-3 whitespace-nowrap rounded-lg border-2 border-white bg-white/15 px-7 py-4 text-sm font-bold text-white backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-primary sm:px-9"
                         >
                             <span>
@@ -218,10 +218,10 @@ export default function Hero() {
                 </div>
             </div>
             {openPopup && (
-        <InquiryPopup
-          onClose={() => setOpenPopup(false)}
-        />
-      )}
+                <InquiryPopup
+                    onClose={() => setOpenPopup(false)}
+                />
+            )}
         </section>
     );
 }

@@ -50,6 +50,13 @@ export async function generateMetadata({ params }) {
 
     const blog = await getBlog(slug);
 
+    if (slug === "the-role-of-supermarket-display-rack-manufacturers-in-modern-retail-success") {
+        return {
+            title: "Display Rack Manufacturers & Modern Retail | Arya Insulation",
+            description: "Read Arya Insulation’s guide to rack manufacturers and modern retail. Explore display planning ideas, store layouts and practical tips for retailers.",
+        };
+    }
+
     if (!blog) {
         return {
             title: "Article Not Found",

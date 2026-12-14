@@ -12,9 +12,9 @@ import Products from '@/components/delhi/Products'
 import NoidaTestimonials from '@/components/noida/NoidaTestimonials'
 
 export const metadata = {
-  title: 'Supermarket Racks in Noida | Manufacturer & Supplier',
+  title: 'Supermarket Rack Manufacturer in Noida | Arya Insulation',
   description:
-    'Find supermarket racks in Noida for retail stores, grocery shops and departmental stores. Explore durable supermarket display racks and shelving systems.',
+    'Arya Insulation offers supermarket rack in noida for retail stores. Ask about custom rack sizes, layouts and supply options across Delhi NCR.',
   alternates: {
     canonical: "/supermarket-racks-in-noida",
   },

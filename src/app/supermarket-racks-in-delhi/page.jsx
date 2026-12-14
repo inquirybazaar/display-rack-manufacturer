@@ -12,9 +12,9 @@ import WhyChooseUs from '@/components/delhi/WhyChooseUs'
 import React from 'react'
 
 export const metadata = {
-  title: 'Supermarket Racks in Delhi | Display Rack Manufacturer',
+  title: 'Supermarket Rack Manufacturer in Delhi | Arya Insulation',
   description:
-    'Buy supermarket racks in Delhi for grocery stores, retail outlets and supermarkets. Explore wall racks, gondola racks and customized display shelving.',
+    'Arya Insulation offers supermarket rack in delhi for retail stores. Ask about custom rack sizes, layouts and supply options across Delhi NCR.',
   alternates: {
     canonical: "/supermarket-racks-in-delhi",
   },

@@ -2,9 +2,9 @@ import React from 'react'
 import Gallery from './Gallery'
 
 export const metadata = {
-    title: "Supermarket Rack Projects in Delhi NCR | Arya Insulation",
+    title: "Supermarket Rack Project Gallery | Arya Insulation",
     description:
-        "See supermarket rack setups by Arya Insulation for supermarkets, grocery, pharmacy and departmental stores in Delhi, Noida, Gurugram and Faridabad.",
+        "View supermarket rack projects and display ideas from Arya Insulation. Explore rack layouts for grocery, pharmacy and retail stores across Delhi NCR.",
     alternates: {
         canonical: "/gallery",
     },

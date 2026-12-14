@@ -11,9 +11,9 @@ import PremiumFinishes from '@/components/gurugram/PremiumFinishes'
 import React from 'react'
 
 export const metadata = {
-  title: 'Supermarket Racks in Gurugram | Retail Rack Supplier',
+  title: 'Supermarket Rack Manufacturer in Gurugram | Arya Insulation',
   description:
-    'Explore supermarket racks in Gurugram for modern retail stores and grocery outlets. Get durable display racks, storage shelving and customized solutions.',
+    'Arya Insulation offers supermarket rack in gurugram (gurgaon) for retail stores. Ask about custom rack sizes, layouts and supply options across Delhi NCR.',
   alternates: {
     canonical: "/supermarket-racks-in-gurugram",
   },

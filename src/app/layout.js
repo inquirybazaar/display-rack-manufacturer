@@ -21,9 +21,9 @@ const inter = Inter({
 
 export const metadata = {
   metadataBase: new URL("https://supermarketrack.net"),
-  title: "Supermarket Racks in Delhi NCR | Arya Insulation",
+  title: "Supermarket Rack Manufacturer in Delhi NCR | Arya Insulation",
   description:
-    "Supermarket racks for supermarkets, hypermarkets, grocery and departmental stores in Delhi, Noida, Gurugram and Faridabad. Free layout and installation.",
+    "Arya Insulation supplies supermarket racks for grocery, hypermarket and departmental stores in Delhi NCR. Request a store layout and installation quote.",
   alternates: {
     canonical: "/",
   },

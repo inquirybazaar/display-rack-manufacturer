@@ -2,9 +2,9 @@ import React from 'react'
 import About from './About'
 
 export const metadata = {
-  title: "Supermarket Rack Supplier, Delhi NCR | About Arya Insulation",
+  title: "About Arya Insulation | Rack Manufacturer | Arya Insulation",
   description:
-    "Arya Insulation designs, supplies and installs supermarket and retail display racks across Delhi NCR, with custom shelf sizes and layouts for every store.",
+    "Learn about Arya Insulation and its supermarket rack solutions for grocery shops, retail stores and commercial spaces. Explore the company and product range.",
   alternates: {
     canonical: "/about-us",
   },
