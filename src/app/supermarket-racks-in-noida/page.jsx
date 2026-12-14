@@ -15,6 +15,9 @@ export const metadata = {
   title: 'Supermarket Racks in Noida | Manufacturer & Supplier',
   description:
     'Find supermarket racks in Noida for retail stores, grocery shops and departmental stores. Explore durable supermarket display racks and shelving systems.',
+  alternates: {
+    canonical: "/supermarket-racks-in-noida",
+  },
 }
 
 export default function page() {

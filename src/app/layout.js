@@ -20,9 +20,13 @@ const inter = Inter({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://supermarketrack.net"),
   title: "Supermarket Racks in Delhi NCR | Arya Insulation",
   description:
     "Supermarket racks for supermarkets, hypermarkets, grocery and departmental stores in Delhi, Noida, Gurugram and Faridabad. Free layout and installation.",
+  alternates: {
+    canonical: "/",
+  },
 };
 
 const schema = {
@@ -68,7 +72,6 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <link rel="canonical" href="https://supermarketrack.net/" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}

@@ -6,6 +6,9 @@ export const metadata = {
   title: "Supermarket Rack Layout & Setup Tips | Arya Insulation",
   description:
     "Tips on supermarket rack layouts, shelving plans and choosing the right supermarket racks for your store, from the Arya Insulation team in Delhi NCR.",
+  alternates: {
+    canonical: "/our-articles",
+  },
 };
 
 export default function page() {

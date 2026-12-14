@@ -15,6 +15,9 @@ export const metadata = {
   title: 'Supermarket Racks in Delhi | Display Rack Manufacturer',
   description:
     'Buy supermarket racks in Delhi for grocery stores, retail outlets and supermarkets. Explore wall racks, gondola racks and customized display shelving.',
+  alternates: {
+    canonical: "/supermarket-racks-in-delhi",
+  },
 }
 
 export default function page() {

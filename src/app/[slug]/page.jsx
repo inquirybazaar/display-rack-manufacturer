@@ -37,7 +37,7 @@ export async function generateMetadata({ params }) {
         //     images: [result.data.image],
         // },
         alternates: {
-            canonical: canonicalUrl,
+            canonical: `/${slug}`,
         },
     };
 }

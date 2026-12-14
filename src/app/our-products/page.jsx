@@ -7,10 +7,9 @@ export const metadata = {
 
     description:
         "86 supermarket display racks for grocery, hypermarket, pharmacy, convenience, bakery, electronics and hardware stores. Custom sizes and a free store layout.",
-
-
-
-
+    alternates: {
+        canonical: "/our-products",
+    },
 };
 
 export default function Page() {

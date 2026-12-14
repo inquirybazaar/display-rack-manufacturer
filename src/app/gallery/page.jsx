@@ -5,7 +5,9 @@ export const metadata = {
     title: "Supermarket Rack Projects in Delhi NCR | Arya Insulation",
     description:
         "See supermarket rack setups by Arya Insulation for supermarkets, grocery, pharmacy and departmental stores in Delhi, Noida, Gurugram and Faridabad.",
-
+    alternates: {
+        canonical: "/gallery",
+    },
 };
 
 export default function page() {
