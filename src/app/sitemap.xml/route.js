@@ -12,6 +12,7 @@ const staticPages = [
     "/contact-us",
     "/gallery",
     "/sitemap",
+    "/supermarket-rack-manufacturer-india",
     "/supermarket-racks-in-delhi",
     "/supermarket-racks-in-gurugram",
     "/supermarket-racks-in-noida",

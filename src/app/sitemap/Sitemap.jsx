@@ -44,6 +44,12 @@ const mainPages = [
         icon: Package,
     },
     {
+        title: "Supermarket Rack Manufacturer in India",
+        description: "Explore supermarket rack solutions for stores across India.",
+        href: "/supermarket-rack-manufacturer-india",
+        icon: Map,
+    },
+    {
         title: "Supermarket Racks in Noida",
         description: "Explore supermarket rack solutions and services in Noida.",
         href: "/supermarket-racks-in-noida",
