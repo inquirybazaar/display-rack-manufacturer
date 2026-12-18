@@ -50,6 +50,12 @@ const mainPages = [
         icon: Map,
     },
     {
+        title: "Supermarket Rack Manufacturer in Ghaziabad",
+        description: "Explore supermarket rack solutions and services in Ghaziabad.",
+        href: "/supermarket-rack-manufacturer-ghaziabad",
+        icon: Map,
+    },
+    {
         title: "Supermarket Racks in Noida",
         description: "Explore supermarket rack solutions and services in Noida.",
         href: "/supermarket-racks-in-noida",
